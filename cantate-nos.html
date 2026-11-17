@@ -13,31 +13,54 @@
         <p>Se você tiver alguma dúvida, sugestão ou quiser saber mais sobre nossos produtos e serviços, não hesite em entrar em contato conosco. Estamos sempre prontos para ouvir você e ajudar no que for necessário. 💖</p>
     </header>
 
-    <main>
-        <form action="enviar_contato.php" method="POST">
-            <div>
-                <label for="nome">Nome:</label>
-                <input type="text" id="nome" name="nome" required>
-            </div>
-            <br>
-            <div>
-                <label for="email">E-mail:</label>
-                <input type="e-mail" id="e-mail" name="email" required>
-            </div>
-            <br>
-            <div>
-                <label for="mensagem">Mensagem:</label><br>
-                <textarea id="mensagem" name="mensagem" rows="5" cols="30" required></textarea>
-            </div>
-            <br>
-            <button type="submit">Enviar</button>
-        </form>
-    </main>
+   <main>
+    <h1>Entre em contato</h1>
+    <p>Tem alguma dúvida, sugestão ou gostaria de compartilhar sua opinião? 
+    Preencha o formulário abaixo. Será um prazer receber sua mensagem!</p>
 
+    <form action="enviar_contato.php" method="POST">
+        <div>
+            <label for="nome">Nome completo:</label>
+            <input type="text" id="nome" name="nome" required>
+        </div>
+        <br>
+
+        <div>
+            <label for="email">Seu e-mail:</label>
+            <input type="email" id="email" name="email" required>
+        </div>
+        <br>
+
+        <div>
+            <label for="mensagem">Escreva sua mensagem:</label><br>
+            <textarea id="mensagem" name="mensagem" rows="7" cols="40" required></textarea>
+        </div>
+        <br>
+
+        <button type="submit">Enviar mensagem</button>
+    </form>
+</main>
+
+<aside class="contato">
+    <h2>Entre em contato</h2>
+
+    <p>📧 Email: contato@email.com</p>
+
+    <p>📱 Telefone: (85) 99999-9999</p>
+
+    <p>📷 Instagram: @seuperfil</p>
+
+    <p>📍 Localização: Fortaleza - CE</p>
+</aside>
+
+<nav>    
+        <a href="index.html">Voltar para o início</a>
+   <br>
+         <a href="sobre.html">sobre</a>  <a href="produtos.html">produtos</a>  <a href="cantate-nos.html">cantate-nos</a>   <a href="serviço.html">serviço</a>  <a href="parceiros.html">parceiros</a>   <a href="portifólio.html">portifólio</a>
+    </nav>
     <footer>
         <br>
-        <a href="index.html">Voltar para o início</a>
-       
+        
     </footer>
 
 </body>
