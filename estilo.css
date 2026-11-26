@@ -92,6 +92,22 @@ footer {
     top: 160px;
     z-index: 3;
 }
+.anuncio4 {
+    top: 190px;
+    z-index: 4;
+}
+.anuncio5 {
+    top: 220px;
+    z-index: 5;
+}
+.anuncio6 {
+    top: 250px;
+    z-index: 6;
+}
+.anuncio7 {
+    top: 280px;
+    z-index: 7;
+}
 .fechar {
     position: absolute;
     top: 5px;
