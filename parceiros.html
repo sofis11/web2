@@ -47,46 +47,47 @@
 
         </section>
 <div class="anuncio anuncio1" id="anuncio1">
-    <button class="fechar" onclick="fecharAnuncio('anuncio1')">X</button>
-    <img src="images.jpeg" alt="risque">
-
+  <img src="images.jpeg" alt="risque" onclick="fecharAnuncio('anuncio1')">
 </div>
 
 <div class="anuncio anuncio2" id="anuncio2">
-    <button class="fechar" onclick="fecharAnuncio('anuncio2')">X</button>
-    <img src="images (2).jpeg" alt="colorama">
-   
+  <img src="images (2).jpeg" alt="colorama" onclick="fecharAnuncio('anuncio2')">
 </div>
 
 <div class="anuncio anuncio3" id="anuncio3">
-    <button class="fechar" onclick="fecharAnuncio('anuncio3')">X</button>
-    <img src="images (1).jpeg" alt="impala">
-   
+  <img src="images (1).jpeg" alt="impala" onclick="fecharAnuncio('anuncio3')">
 </div>
 
 <div class="anuncio anuncio4" id="anuncio4">
-    <button class="fechar" onclick="fecharAnuncio('anuncio4')">X</button>
-    <img src="images (3).jpeg" alt="aleatório">
-
+  <img src="images (3).jpeg" alt="aleatório" onclick="fecharAnuncio('anuncio4')">
 </div>
 
-<div class="anuncio anuncio5" id="anuncio4">
-    <button class="fechar" onclick="fecharAnuncio('anuncio4')">X</button>
-    <img src="images (4).jpeg" alt="aleatório">
-
+<div class="anuncio anuncio5" id="anuncio5">
+  <img src="images (4).jpeg" alt="aleatório" onclick="fecharAnuncio('anuncio5')">
 </div>
 
-<div class="anuncio anuncio6" id="anuncio4">
-    <button class="fechar" onclick="fecharAnuncio('anuncio4')">X</button>
-    <img src="images (5).jpeg" alt="aleatório">
-
+<div class="anuncio anuncio6" id="anuncio6">
+  <img src="images (5).jpeg" alt="aleatório" onclick="fecharAnuncio('anuncio6')">
 </div>
 
-<div class="anuncio anuncio7" id="anuncio4">
-    <button class="fechar" onclick="fecharAnuncio('anuncio4')">X</button>
-    <img src="images (6).jpeg" alt="aleatório">
-
+<div class="anuncio anuncio7" id="anuncio7">
+  <img src="images (6).jpeg" alt="aleatório" onclick="fecharAnuncio('anuncio7')">
 </div>
+<script>
+  function fecharAnuncio(id) {
+    // esconde o anúncio clicado
+    document.getElementById(id).classList.add('escondido');
+
+    // conta quantos ainda estão visíveis
+    const visiveis = document.querySelectorAll('.anuncio:not(.escondido)');
+
+    // se fechou o último, todos voltam
+    if (visiveis.length === 0) {
+      document.querySelectorAll('.anuncio').forEach(a => a.classList.remove('escondido'));
+    }
+  }
+</script>
+
     </main>
 
 <aside class="parceiros">
@@ -102,14 +103,13 @@
     <p>Marca que apresenta coleções variadas de esmaltes e produtos para cuidados com as unhas.</p>
 
 </aside>
-
-    <nav>    
-        <a href="index.html">Voltar para o início</a>
+<footer> <a href="index.html">Voltar para o início</a></footer>
+    <nav class="menu">    
    <br>
          <a href="sobre.html">sobre</a>  <a href="produtos.html">produtos</a>  <a href="cantate-nos.html">cantate-nos</a>   <a href="serviço.html">serviço</a>  <a href="parceiros.html">parceiros</a>   <a href="portifólio.html">portifólio</a>
     </nav>
 
-   
+    
 
 </body>
 </html>

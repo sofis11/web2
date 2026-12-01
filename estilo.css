@@ -30,6 +30,8 @@ nav {
     background-color: #ffd9e8;
     color:white;
     padding: 10px;
+    gap: 20px;
+    font-size: 20px;
     border-bottom-left-radius: 12px;
     border-bottom-right-radius: 12px;
     border-top-left-radius: 12px ; 
@@ -69,7 +71,7 @@ footer {
     height: 500px;
     background-color: #ffdee4;
     border: 1px solid #e778a3;
-    z-index: 1000;
+    z-index: 1000;;
 }
 .anuncio img {
     width: 100%;
@@ -107,6 +109,9 @@ footer {
 .anuncio7 {
     top: 280px;
     z-index: 7;
+}
+.anuncio.escondido {
+    display: none;
 }
 .fechar {
     position: absolute;
